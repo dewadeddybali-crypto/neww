@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "odeclient",
+  "version": "${version}",
+  "name": "OdeClient",
+  "description": "Modular client: HUD modules, base finder and more. Press Right Shift to open the menu.",
+  "icon": "assets/odeclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.odeclient.OdeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
